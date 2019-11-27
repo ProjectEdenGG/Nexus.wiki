@@ -34,10 +34,10 @@ All services should extend the `BaseService` for helper methods and access to th
 ## ORM
 Data persistence is a huge part of Bear Nation's core, and we use the anti-ORM library [Norm](https://github.com/dieselpoint/norm/) (Not-ORM) to help us interface with our database. A simple service layer was designed to enable the controllers (commands, listeners, etc) to use the data available through Norm.
 
-### What's an ORM? Why do we use an "Anti/Micro-ORM"?
+### What's an ORM? Why do we use an "Micro-ORM"?
 ORM stands for Object-Relational Mapping. In simple and relevant terms, an ORM library creates a relationship between your database and your java objects. It helps load the data into your object, and deposit it back into the database. 
 
-[This blog post](https://blog.dieselpoint.com/a-minimalist-good-enough-approach-to-object-relational-mapping-64df9798b276) from the original developer of Norm explains why an "Anti-ORM" is, in some cases, a better approach. 
+[This blog post](https://blog.dieselpoint.com/a-minimalist-good-enough-approach-to-object-relational-mapping-64df9798b276) from the original developer of Norm explains why a "Micro-ORM" is, in some cases, a better approach. 
 
 For more information on Norm, please read the [official documentation](https://github.com/dieselpoint/norm/).
 
