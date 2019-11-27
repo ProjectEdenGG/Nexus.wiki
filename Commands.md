@@ -113,7 +113,7 @@ If you want to have a method level permission that does not fall under the class
 **Location:** Method  
 **Required:** On all executable methods
 
-Define the argument path needed to execute the method. When the command is run, the framework checks each available path and decides which one the arguments best match. If no match is found, it will look for an empty path (nothing in the parenthesis). 
+Define the argument path needed to execute the method. When the command is run, the framework checks each available paths and decides which one the arguments best match. If no match is found, it will look for an empty path (nothing in the parenthesis). 
 
 ### Syntax
 - Literal words are treated as such
