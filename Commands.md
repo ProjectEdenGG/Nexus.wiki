@@ -42,32 +42,32 @@ public class ExampleCommand extends CustomCommand {
     }
 
     @Path
-    public void help() {
+    void help() {
         reply("You didn't pass any arguments that match what we expected, so this is method is executed by default!");
     }
 
     @Path("hello")
-    public void helloWorld() {
+    void helloWorld() {
         reply("Hello, World!");
     }
 
     // Inject arguments
     @Path("add {int} {int}")
-    public void add(@Arg int num1, @Arg int num2) {
+    void add(@Arg int num1, @Arg int num2) {
         reply("Result: " + num1 + num2);
     }
 
     @Path("msg {player} {string...}")
     // Require permission: example.command.message
     @Permission("message")
-    public void message(@Arg Player recipient, @Arg String message) {
+    void message(@Arg Player recipient, @Arg String message) {
         recipient.sendMessage("From " + player() + ": " + message);
         reply("To " + recipient.getName() + ": " + message);
     }
 
     // Default arguments
     @Path("default [string]")
-    public void defaultArg(@Arg("Hello!") String arg) {
+    void defaultArg(@Arg("Hello!") String arg) {
         // arg will have a default value if not passed
         reply("Argument: " + arg);
     }
