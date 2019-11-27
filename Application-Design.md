@@ -1,6 +1,6 @@
 On this page we will cover a little about why BNCore is designed the way it is. Please note, the design is constantly evolving as we discover new challenges and new patterns.
 
-# MVC
+# MVC(S)
 In web application design, the most popular design pattern is called `MVC`; Model, View, Controller. In short, it splits the logic of the most important parts of the application into three separate pieces. Models are your data, views display the data in the browser, and controllers control the logic. 
 
 Similarly, there are three main pieces of BNCore. They are mostly the same, but we add a ["Service" layer](https://stackoverflow.com/questions/5702391/mvcs-model-view-controller-service) and combine the Controllers and Views into one, due to the nature of Minecraft programming.
