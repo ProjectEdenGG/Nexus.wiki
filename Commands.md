@@ -150,6 +150,7 @@ Define a method argument to be a command argument. Method arguments must match t
 - Any `[]` path arguments MUST have a corresponding method argument WITH a default value.
 - Nothing else is injected into the method.
 
+Note that defaults are only respected within the framework's wiring. Calling the method directly in code doesn't respect the defaults, you will have to pass them yourself. 
 
 # CustomCommand class
 All commands must extend this class, and the command's constructor must call `super(event);`. The class mostly consists of helper methods. 
