@@ -39,6 +39,7 @@ public class ExampleCommand extends CustomCommand {
     // Constructor (required)
     public ExampleCommand(CommandEvent event) {
         super(event);
+        // Initialize other things
     }
 
     @Path
