@@ -17,10 +17,10 @@ Please note that it is still under development and may change.
 
 # Technology behind it
 The main resource that the commands framework utilizes is Annotations. Annotations are descriptors or metadata on classes, methods, variables, or parameters. By themselves they do nothing, but using reflection (reading that metadata in runtime), you can utilize those annotations to make real decisions. Some examples of how the framework utilizes annotations are:
-- Command aliases (`[@Aliases](https://github.com/Pugabyte/BNCore/wiki/Commands#aliases)`)
-- Command permissions (`[@Permission](https://github.com/Pugabyte/BNCore/wiki/Commands#permission)`)
-- Command argument paths (`[@Path](https://github.com/Pugabyte/BNCore/wiki/Commands#path)`)
-- Command arguments and default argument values (`[@Arg](https://github.com/Pugabyte/BNCore/wiki/Commands#arg)`)
+- Command aliases ([`@Aliases`](https://github.com/Pugabyte/BNCore/wiki/Commands#aliases))
+- Command permissions ([`@Permission`](https://github.com/Pugabyte/BNCore/wiki/Commands#permission))
+- Command argument paths ([`@Path`](https://github.com/Pugabyte/BNCore/wiki/Commands#path))
+- Command arguments and default argument values ([`@Arg`](https://github.com/Pugabyte/BNCore/wiki/Commands#arg))
 
 The framework also utilizes an abstract class that each command must extend which provides all of the magic you can use when implementing your command. For example, to throw an error, simply write: `error("Your message here");` and the framework handles the rest. 
 
