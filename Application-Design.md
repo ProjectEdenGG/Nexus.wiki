@@ -15,14 +15,14 @@ Similarly, there are three main pieces of BNCore. They are mostly the same, but 
 
 Splitting up the application into these pieces allow us to create patterns (e.g. [commands framework](https://github.com/Pugabyte/BNCore/wiki/Commands) and services pattern), centralize logic, and overall improve the organization of our application.
 
-# Models
+## Models
 When we need an object to store data in memory and use in our logic, we create a model. Usually a very simple POJO.
 
 We use [Lombok](https://projectlombok.org/) to enhance our models. Most of our POJOs just have the [`@Data`](https://projectlombok.org/features/Data) annotation on the class which creates constructors, getters and setters for us. 
 
 NOTE: You will need to install the Lombok plugin in Intellij to gain access to Lombok's features while developing.
 
-# Services
+## Services
 Our service layer has two jobs: 
 - Work with data
     - Database queries should never be run outside of a service.
@@ -33,10 +33,10 @@ All services should extend the `BaseService` for helper methods and access to th
 
 **IMPORTANT**: When using a service, ALWAYS create a new instance. The same service should never be used for multiple unrelated processes, especially asynchronously. 
 
-## ORM
+### ORM
 Data persistence is a huge part of Bear Nation's core, and we use the anti-ORM library [Norm](https://github.com/dieselpoint/norm/) (Not-ORM) to help us interface with our database. A simple service layer was designed to enable the controllers (commands, listeners, etc) to use the data available through Norm.
 
-### What's an ORM? Why do we use an "Micro-ORM"?
+#### What's an ORM? Why do we use an "Micro-ORM"?
 ORM stands for Object-Relational Mapping. In simple and relevant terms, an ORM library creates a relationship between your database and your java objects. It helps load the data into your object, and deposit it back into the database. 
 
 When creating a model that will be stored persistently, a database table is created mirroring object's properties in the `bearnation` database. Norm then handles the relationship between the two.
@@ -47,7 +47,7 @@ For more information on Norm, please read the [official documentation](https://g
 
 We run a [modified version](https://github.com/Pugabyte/norm/), but the differences are minimal. 
 
-# Controllers
+## Controllers
 In BNCore, our controllers are a composite of multiple different pieces that make up the "front-end". This is where everything that a user interacts with directly happens, most notably commands and event listeners. Controllers ask the services for data and common logic, and control the entire user experience. 
 
 If we create a public API, it would also be considered a controller.
