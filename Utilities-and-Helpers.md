@@ -53,14 +53,14 @@ ItemStack item = new ItemStackBuilder(Material.APPLE)
     .build();
 ```
 
-- `amount(amount)` -
-- `name(displayName)` -
-- `lore(lore)` -
-- `lore(lore)` -
-- `enchant(enchantment)` -
-- `enchant(enchantment, level)` -
-- `enchant(enchantment, level, ignoreLevelRestriction)` -
-- `effect(potionEffectType)` -
-- `effect(potionEffectType, seconds)` -
-- `effect(potionEffectType, seconds, amplifier)` -
-- `itemFlags(flags)` -
+- `amount(amount)`
+- `name(displayName)`
+- `lore(lore)`
+- `lore(lore)`
+- `enchant(enchantment)`
+- `enchant(enchantment, level)`
+- `enchant(enchantment, level, ignoreLevelRestriction)`
+- `effect(potionEffectType)`
+- `effect(potionEffectType, seconds)`
+- `effect(potionEffectType, seconds, amplifier)`
+- `itemFlags(flags)`
