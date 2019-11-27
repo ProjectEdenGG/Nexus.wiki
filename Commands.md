@@ -156,7 +156,7 @@ Note that defaults are only respected within the framework's wiring. Calling the
 All commands must extend this class, and the command's constructor must call `super(event);`. The class mostly consists of helper methods. 
 ## Helper methods
 ### Chat
-- `getPrefix()` - Returns the command's prefix, which is the class name without `Command` in our default format.
+- `getPrefix()` - Returns the command's prefix, which is the class name without `Command` in our default format. Override it by setting the `PREFIX` variable. 
 - `send(player, message)` - Send a colored message to a player
 - `send(player, message, delay)` - Send a delayed (ms) message to a player
 - `reply(message)` - Send a message to the executor
