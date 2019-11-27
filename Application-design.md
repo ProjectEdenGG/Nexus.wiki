@@ -20,6 +20,10 @@ When we need an object to store data in memory and use in our logic, we create a
 
 When creating a model that will be stored persistently, a database table is created mirroring object's properties in the `bearnation` database.
 
+We use [Lombok](https://projectlombok.org/) to enhance our models. Most of our POJOs just have the [`@Data`](https://projectlombok.org/features/Data) annotation on the class which creates constructors, getters and setters for us. 
+
+NOTE: You will need to install the Lombok plugin in Intellij to gain access to Lombok's features while developing.
+
 # Services
 Our service layer has two jobs: 
 - Work with data
