@@ -55,7 +55,7 @@ public class ExampleCommand extends CustomCommand {
     // Inject arguments
     @Path("add {int} {int}")
     void add(@Arg int num1, @Arg int num2) {
-        reply("Result: " + num1 + num2);
+        reply("Result: " + (num1 + num2));
     }
 
     @Path("msg {player} {string...}")
