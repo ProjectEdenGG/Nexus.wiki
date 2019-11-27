@@ -1,3 +1,5 @@
+Will move to a javadoc soon:tm:
+
 # BNCore
 - `void log(message)` - Log a message
 - `void warn(message)` - Log a warning
