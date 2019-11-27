@@ -16,9 +16,7 @@ Similarly, there are three main pieces of BNCore. They are mostly the same, but 
 Splitting up the application into these pieces allow us to create patterns (e.g. [commands framework](https://github.com/Pugabyte/BNCore/wiki/Commands) and services pattern), centralize logic, and overall improve the organization of our application.
 
 # Models
-When we need an object to store data in memory and use in our logic, we create a model. Usually a very simple POJO. 
-
-When creating a model that will be stored persistently, a database table is created mirroring object's properties in the `bearnation` database.
+When we need an object to store data in memory and use in our logic, we create a model. Usually a very simple POJO.
 
 We use [Lombok](https://projectlombok.org/) to enhance our models. Most of our POJOs just have the [`@Data`](https://projectlombok.org/features/Data) annotation on the class which creates constructors, getters and setters for us. 
 
@@ -40,6 +38,8 @@ Data persistence is a huge part of Bear Nation's core, and we use the anti-ORM l
 
 ### What's an ORM? Why do we use an "Micro-ORM"?
 ORM stands for Object-Relational Mapping. In simple and relevant terms, an ORM library creates a relationship between your database and your java objects. It helps load the data into your object, and deposit it back into the database. 
+
+When creating a model that will be stored persistently, a database table is created mirroring object's properties in the `bearnation` database. Norm then handles the relationship between the two.
 
 [This blog post](https://blog.dieselpoint.com/a-minimalist-good-enough-approach-to-object-relational-mapping-64df9798b276) from the original developer of Norm explains why a "Micro-ORM" is, in some cases, a better approach. 
 
