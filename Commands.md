@@ -164,6 +164,7 @@ All commands must extend this class, and the command's constructor must call `su
 - `error(message)` - Throw an error that is displayed to the player. Stops execution.
 ### Executor 
 - `sender()` - Returns the executor
+
 Calling the following performs an executor check (e.g. to make a command console only, call `console()`)
 - `player()` - Checks executor is a player and returns the player object
 - `console()` - Checks executor is console and returns the console object
