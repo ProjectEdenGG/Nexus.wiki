@@ -77,7 +77,7 @@ public class ExampleCommand extends CustomCommand {
 All done! Nothing else is needed.
 
 # Annotations
-## @Aliases
+## `@Aliases`
 **Location:** Class  
 **Required:** Yes
 
@@ -89,7 +89,7 @@ Examples:
 @Aliases({"examplecommand", "examplecmd"})
 ```
 
-## @Permission
+## `@Permission`
 **Location:** Class and Method  
 **Required:** No
 
@@ -109,7 +109,7 @@ If you want to have a method level permission that does not fall under the class
 @Permission(value = "some.permission.here", absolute = true)
 ```
 
-## @Path
+## `@Path`
 **Location:** Method  
 **Required:** On all executable methods
 
@@ -141,7 +141,7 @@ Examples:
 @Path("dosomething {player} [string]")
 ```
 
-## @Arg
+## `@Arg`
 **Location:** Parameter  
 **Required:** Yes
 
