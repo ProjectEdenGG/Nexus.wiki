@@ -104,7 +104,8 @@ Examples:
 @Permission("example.command")
 ```
 
-If you want to have a method level permission that does not fall under the class's permission namespace, use: ```java
+If you want to have a method level permission that does not fall under the class's permission namespace, use: 
+```java
 @Permission(value = "some.permission.here", absolute = true)
 ```
 
@@ -135,9 +136,9 @@ Paths also control tab completion if the type has an available tab completer. Se
 Examples:
 ```java
 @Path("example")
-@Path("example2 {player} {string}")
-@Path("example3 (one|uno)")
-@Path("example4 {int}")
+@Path("example2 (one|uno)")
+@Path("example3 {int}")
+@Path("example4 {player} [string]")
 ```
 
 ## @Arg
