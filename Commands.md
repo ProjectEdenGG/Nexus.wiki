@@ -83,6 +83,12 @@ All done! Nothing else is needed.
 
 Define all aliases of the command. 
 
+Examples:
+```java
+@Aliases("examplecommand")
+@Aliases({"examplecommand", "examplecmd"})
+```
+
 ## @Permission
 **Location:** Class and Method  
 **Required:** No
@@ -93,7 +99,14 @@ If the annotation exists on the method, the permission is only required for that
 
 If the annotation exists on both, both the class permission and the method permission are required. By default, the method permission extends the class permission. For example, if the class requires `example.command`, and the method should require `example.command.dosomething`, then you would write `@Permission("dosomething")`. The framework concatenates the two together.
 
-If you want to have a method level permission that does not fall under the class's permission namespace, use: `@Permission(value = "some.permission.here", absolute = true)`.
+Examples:
+```java
+@Permission("example.command")
+```
+
+If you want to have a method level permission that does not fall under the class's permission namespace, use: ```java
+@Permission(value = "some.permission.here", absolute = true)
+```
 
 ## @Path
 **Location:** Method  
@@ -113,10 +126,19 @@ Define the argument path needed to execute the method. When the command is run, 
     - Use `{string...}` to capture all subsequent arguments
 - Player, OfflinePlayer
     - Default to `self` to default to executor
+- Date (TODO)
 - Int(eger), Double, Float, Short, Long, Byte
-- Your own! See [Custom Argument Types](TODO)
+- Your own! See [Custom Argument Types](https://github.com/Pugabyte/BNCore/wiki/Commands#custom-argument-types)
 
-Paths also control tab completion if the type has an available tab completer. See [Tab Completion](TODO)
+Paths also control tab completion if the type has an available tab completer. See [Tab Completion](https://github.com/Pugabyte/BNCore/wiki/Commands#tab-completion)
+
+Examples:
+```java
+@Path("example")
+@Path("example2 {player} {string}")
+@Path("example3 (one|uno)")
+@Path("example4 {int}")
+```
 
 ## @Arg
 **Location:** Parameter  
