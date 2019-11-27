@@ -137,8 +137,8 @@ Examples:
 ```java
 @Path("example")
 @Path("example2 (one|uno)")
-@Path("example3 {int}")
-@Path("example4 {player} [string]")
+@Path("{int}")
+@Path("dosomething {player} [string]")
 ```
 
 ## @Arg
