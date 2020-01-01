@@ -2,7 +2,7 @@ BNCore has a custom commands framework built with Bear Nation in mind.
 
 Instead of having one giant method with a ton of if statements and switch cases, each function of the command has it's own method in the class. 
 
-[Before](https://github.com/Pugabyte/BNCore/blob/24329a612a8ad228cbfabc50d5e56a6d999f362f/src/main/java/me/pugabyte/bncore/features/tameables/TameablesCommand.java) vs [After](https://github.com/Pugabyte/BNCore/tree/c927ee942ce5cbbf55a0511b92d98185cb809f1b/src/main/java/me/pugabyte/bncore/features/tameables/TameablesCommand.java)
+[Before](https://github.com/Pugabyte/BNCore/blob/24329a612a8ad228cbfabc50d5e56a6d999f362f/src/main/java/me/pugabyte/bncore/features/tameables/TameablesCommand.java) vs [After](https://github.com/Pugabyte/BNCore/tree/master/src/main/java/me/pugabyte/bncore/features/tameables/TameablesCommand.java)
 
 Please note that it is still under development and may change. 
 
