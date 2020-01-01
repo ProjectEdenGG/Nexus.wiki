@@ -82,7 +82,7 @@ All done! Nothing else is needed.
 **Location:** Class  
 **Required:** Yes
 
-Define all aliases of the command. 
+Define all aliases of the command. The class name is used 
 
 Examples:
 ```java
@@ -99,6 +99,8 @@ If the annotation exists on the class, all methods will require that permission.
 If the annotation exists on the method, the permission is only required for that method.
 
 If the annotation exists on both, both the class permission and the method permission are required. By default, the method permission extends the class permission. For example, if the class requires `example.command`, and the method should require `example.command.dosomething`, then you would write `@Permission("dosomething")`. The framework concatenates the two together.
+
+To require a permission not under the class permission's path, write `@Permission(value = "other.permission", absolute = true)`
 
 Examples:
 ```java
@@ -153,6 +155,8 @@ Define a method argument to be a command argument. Method arguments must match t
 
 Note that defaults are only respected within the framework's wiring. Calling the method directly in code doesn't respect the defaults, you will have to pass them yourself. 
 
+Specify a tab completer with `@Arg(tabCompleter = YourClass.class)`. See See [Tab Completion](https://github.com/Pugabyte/BNCore/wiki/Commands#tab-completion) for more info.
+
 # CustomCommand class
 All commands must extend this class, and the command's constructor must call `super(event);`. The class mostly consists of helper methods. 
 ## Helper methods
@@ -180,7 +184,29 @@ Arrays and indexes are hard. There are multiple methods to return the argument a
 - `playerArg(index)` - Returns a Player or an OfflinePlayer
 
 # Tab Completion
-TODO
+Tab completion is built into each command based off available paths. You can also add tab completers for custom classes by adding a method annotated by `@TabCompleterFor` inside your command class.
+
+```java
+@TabCompleterFor(YourClass.class)
+List<String> yourClassTabComplete(String filter) {
+    return YourManager.find(filter);
+}
+```
 
 # Custom Argument Types 
-TODO
+You can add custom classes to your injectable arguments by overriding the `convert` method. 
+
+```java
+@Override
+public Object convert(String value, Class<?> type) {
+    if (YourClass.class == type) {
+        // Handle defaults
+        if ("self".equalsIgnoreCase(value))
+            return YourManager.get(player());
+        // Do conversion
+        return YourManager.get(value);
+    }
+    // Always call super to fallback to other types
+    return super.convert(value, type);
+}
+```
